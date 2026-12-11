@@ -1,0 +1,32 @@
+PERSON Pip Draws the title screen in four shades of green
+PERSON Tess Animates the walk cycle one pixel at a time
+PERSON Moss Builds the marsh level out of eight-pixel tiles
+PERSON Rue Writes the ferryman's dialogue
+PERSON Lark Composes a tune that loops during the ferry ride
+PERSON Hex Makes the ferry stop at each dock
+PERSON Dot Tracks down bugs at the water's edge
+PERSON Fern Runs the game on a scratched-up handheld
+PERSON Odo Solders new speakers into old consoles
+PERSON Kit Lends out headphones at the demo table
+PERSON Fizz Programs the pinball flippers
+PERSON Lux Designs a pinball table shaped like a moth
+PERSON Vim Records the sound of a marble striking glass
+PERSON Nell Tries to beat the high score before closing
+PERSON Quill Brings a solo fishing game on one cartridge
+
+FRIENDS Pip Tess
+FRIENDS Pip Moss
+FRIENDS Tess Rue
+FRIENDS Moss Rue
+FRIENDS Moss Lark
+FRIENDS Tess Lark
+FRIENDS Rue Hex
+FRIENDS Lark Hex
+FRIENDS Hex Dot
+FRIENDS Dot Fern
+FRIENDS Fern Odo
+FRIENDS Odo Kit
+FRIENDS Fizz Lux
+FRIENDS Lux Vim
+FRIENDS Vim Nell
+FRIENDS Nell Fizz
